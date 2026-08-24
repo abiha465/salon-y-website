@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Y - Luxury Beauty Experience | DHA Lahore</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">SALON Y</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">HOME</a></li>
+                <li><a href="#services" class="nav-link">SERVICES</a></li>
+                <li><a href="#bridal" class="nav-link">BRIDAL</a></li>
+                <li><a href="#gallery" class="nav-link">GALLERY</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+            <button class="book-btn nav-book">BOOK NOW</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=1200&h=800&fit=crop" alt="Luxury Salon" class="hero-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text-container">
+                <h1 class="hero-title">SALON Y</h1>
+                <div class="hero-tagline">
+                    <p class="tagline-main">Your best you</p>
+                    <p class="tagline-sub">is what we strive to achieve.</p>
+                </div>
+                <div class="location-badge">DHA PHASE 3 • LAHORE</div>
+            </div>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToBooking()">BOOK YOUR APPOINTMENT</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">EXPLORE SERVICES</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <div class="wheel"></div>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION SECTION -->
+    <section class="intro-section">
+        <div class="intro-container">
+            <h2 class="section-title">WHERE BEAUTY MEETS PRECISION</h2>
+            <p class="intro-text">
+                At Salon Y, every detail is designed around you. From precision hair artistry to sophisticated bridal transformations, our beauty experience is created for women who expect exceptional care, refined technique, and beautiful results.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services-section">
+        <div class="services-container">
+            <h2 class="section-title">THE SALON Y EXPERIENCE</h2>
+            
+            <!-- Service 1: Hair -->
+            <div class="service-item service-item-1">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800&h=600&fit=crop" alt="Expert Hair Styling">
+                </div>
+                <div class="service-content">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">EXPERT HAIR STYLING & CARE</h3>
+                    <p class="service-description">Precision artistry meets luxurious care. Our stylists deliver custom looks tailored to your unique features and lifestyle.</p>
+                    <ul class="service-list">
+                        <li>Precision Haircuts</li>
+                        <li>Custom Blow Drys</li>
+                        <li>Hair Protein & Keratin Treatments</li>
+                        <li>Signature Highlights</li>
+                        <li>Balayage</li>
+                    </ul>
+                    <button class="explore-btn">EXPLORE</button>
+                </div>
+            </div>
+
+            <!-- Service 2: Nails -->
+            <div class="service-item service-item-2">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&h=600&fit=crop" alt="Luxury Nail Lounge">
+                </div>
+                <div class="service-content">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">LUXURY NAIL LOUNGE</h3>
+                    <p class="service-description">Impeccable nails crafted with precision and care. From classic elegance to contemporary designs, discover your signature look.</p>
+                    <ul class="service-list">
+                        <li>Perfect Manicures</li>
+                        <li>Nourishing Pedicures</li>
+                        <li>Custom Acrylic Nail Extensions</li>
+                        <li>Trending Nail Art</li>
+                    </ul>
+                    <button class="explore-btn">EXPLORE</button>
+                </div>
+            </div>
+
+            <!-- Service 3: Skincare -->
+            <div class="service-item service-item-3">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1546818150-76bc9c4547b7?w=800&h=600&fit=crop" alt="Aesthetics & Skincare">
+                </div>
+                <div class="service-content">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">AESTHETICS & GLOWING SKINCARE</h3>
+                    <p class="service-description">Advanced skincare treatments designed to reveal your radiant, luminous complexion with precision and refinement.</p>
+                    <ul class="service-list">
+                        <li>Janssen/Hydra Facials</li>
+                        <li>Deep Skin Cleansing</li>
+                        <li>Charcoal Face Masks</li>
+                        <li>Whitening Skin Polish</li>
+                    </ul>
+                    <button class="explore-btn">EXPLORE</button>
+                </div>
+            </div>
+
+            <!-- Service 4: Makeup -->
+            <div class="service-item service-item-4">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603be0?w=800&h=600&fit=crop" alt="Elite Makeup Studio">
+                </div>
+                <div class="service-content">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">ELITE MAKEUP STUDIO</h3>
+                    <p class="service-description">Transformative makeup artistry for every occasion. From everyday elegance to bridal perfection, we create looks that celebrate you.</p>
+                    <ul class="service-list">
+                        <li>Elegant Party Makeup</li>
+                        <li>Engagement/Nikah Looks</li>
+                        <li>Premium Airbrush Bridal Transformations</li>
+                    </ul>
+                    <button class="explore-btn">EXPLORE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIGNATURE EXPERIENCE SECTION -->
+    <section class="signature-section">
+        <div class="signature-container">
+            <h2 class="signature-title">YOUR MOMENT.<br>YOUR LOOK.<br>YOUR BEST YOU.</h2>
+            <p class="signature-text">Whether you're preparing for an important occasion or simply making time for yourself, Salon Y brings together beauty expertise and a refined salon experience under one roof.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">DISCOVER SALON Y</button>
+        </div>
+    </section>
+
+    <!-- BRIDAL SECTION -->
+    <section id="bridal" class="bridal-section">
+        <div class="bridal-container">
+            <div class="bridal-content">
+                <h2 class="bridal-title">THE BRIDAL EDIT</h2>
+                <p class="bridal-text">From your engagement and Nikah to the moments leading to your big day, discover polished beauty looks created to complement your celebration.</p>
+                <div class="bridal-features">
+                    <div class="bridal-feature">
+                        <h4>Premium Airbrush Bridal Transformations</h4>
+                        <p>Flawless, long-lasting beauty that photographs beautifully under every light.</p>
+                    </div>
+                    <div class="bridal-feature">
+                        <h4>Engagement & Nikah Looks</h4>
+                        <p>Custom beauty styling to celebrate your most important moments with confidence and radiance.</p>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-bridal">ENQUIRE FOR YOUR BRIDAL LOOK</button>
+            </div>
+            <div class="bridal-image">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=700&fit=crop" alt="Bridal Beauty">
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY SALON Y SECTION -->
+    <section class="why-section">
+        <div class="why-container">
+            <h2 class="section-title">WHY SALON Y</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <h3>PRECISION</h3>
+                    <p>Beauty services approached with meticulous attention to detail.</p>
+                </div>
+                <div class="why-card">
+                    <h3>PERSONALIZED</h3>
+                    <p>Looks and treatments selected around your individual occasion and preferences.</p>
+                </div>
+                <div class="why-card">
+                    <h3>REFINED</h3>
+                    <p>A sophisticated beauty environment designed for a premium experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery-section">
+        <div class="gallery-container">
+            <h2 class="section-title">SALON Y GALLERY</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-1">
+                    <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=400&h=500&fit=crop" alt="Hair Styling">
+                </div>
+                <div class="gallery-item gallery-item-2">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=500&fit=crop" alt="Nail Art">
+                </div>
+                <div class="gallery-item gallery-item-3">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603be0?w=400&h=500&fit=crop" alt="Makeup">
+                </div>
+                <div class="gallery-item gallery-item-4">
+                    <img src="https://images.unsplash.com/photo-1546818150-76bc9c4547b7?w=400&h=500&fit=crop" alt="Skincare">
+                </div>
+                <div class="gallery-item gallery-item-5">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=500&fit=crop" alt="Bridal">
+                </div>
+                <div class="gallery-item gallery-item-6">
+                    <img src="https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=400&h=500&fit=crop" alt="Salon Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section id="contact" class="location-section">
+        <div class="location-container">
+            <div class="location-info">
+                <h2 class="location-title">VISIT SALON Y</h2>
+                <div class="location-details">
+                    <div class="detail-block">
+                        <h4>ADDRESS</h4>
+                        <p>172-Y Commercial, Phase 3<br>DHA, Lahore, Pakistan</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>OPEN DAILY</h4>
+                        <p>Monday – Sunday<br>11:00 AM – 8:00 PM</p>
+                    </div>
+                </div>
+                <button class="btn btn-primary">GET DIRECTIONS</button>
+            </div>
+            <div class="location-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3320.1234567890!2d74.3587!3d31.5497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sDHA%20Phase%203%2C%20Lahore!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="400" style="border: none; border-radius: 4px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section class="final-cta-section">
+        <div class="final-cta-container">
+            <h2 class="final-cta-title">READY FOR YOUR BEST YOU?</h2>
+            <p class="final-cta-text">Your next beauty moment starts at Salon Y.</p>
+            <div class="final-cta-buttons">
+                <button class="btn btn-primary btn-large">BOOK YOUR APPOINTMENT</button>
+                <button class="btn btn-secondary btn-large">CALL / WHATSAPP</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <h3>SALON Y</h3>
+                <p>"Your best you" is what we strive to achieve.</p>
+                <p class="footer-address">172-Y Commercial, Phase 3, DHA, Lahore, Pakistan</p>
+                <p class="footer-hours">Monday – Sunday<br>11:00 AM – 8:00 PM</p>
+            </div>
+            <div class="footer-nav">
+                <h4>NAVIGATION</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#bridal">Bridal</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Salon Y. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>BOOK YOUR APPOINTMENT</h2>
+            <form class="booking-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone" required>
+                <select required>
+                    <option value="">Select Service</option>
+                    <option value="hair">Expert Hair Styling & Care</option>
+                    <option value="nails">Luxury Nail Lounge</option>
+                    <option value="skincare">Aesthetics & Glowing Skincare</option>
+                    <option value="makeup">Elite Makeup Studio</option>
+                    <option value="bridal">Bridal Services</option>
+                </select>
+                <input type="date" required>
+                <input type="time" required>
+                <textarea placeholder="Special requests or occasion details"></textarea>
+                <button type="submit" class="btn btn-primary">CONFIRM BOOKING</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
